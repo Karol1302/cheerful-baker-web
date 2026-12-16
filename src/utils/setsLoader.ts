@@ -1,8 +1,9 @@
 import { getAssetUrl } from './url';
 
-interface SetImage {
+export interface SetImage {
   url: string;
   description: string;
+  hover?: boolean;
 }
 
 export type OfferTag = 'zestaw' | 'pojedynczy';
@@ -19,6 +20,13 @@ export interface GiftSet {
   current?: boolean; // Keeping for backward compatibility with data
   images: SetImage[];
 }
+
+export const getHoverImage = (set: GiftSet): string | undefined => {
+  const hoverImg = set.images.find(
+    (img) => img.hover === true && img.url && img.url !== set.thumbnail
+  );
+  return hoverImg?.url;
+};
 
 export const getSetsFromJson = async (): Promise<GiftSet[]> => {
   try {

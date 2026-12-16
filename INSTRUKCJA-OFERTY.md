@@ -50,6 +50,7 @@ Dodaj kolejny obiekt na końcu tablicy `sets`. Oferta pokazuje najpierw zestawy 
 - `tag` to `pojedynczy` lub `zestaw` i przypisuje produkt do odpowiedniego filtra.
 - `setNumber` to numer zestawu zapisany jako liczba, np. `3`. Dodaj go do ponumerowanych zestawów, używając unikalnego numeru.
 - `shortDescription` jest opcjonalny i wyświetla się na liście; bez niego używany jest `description`.
+- `hover: true` na drugim zdjęciu w `images` sprawia, że po najechaniu na miniaturę produktu w ofercie zdjęcie płynnie podmienia się na to drugie ujęcie (bez tej flagi miniatura płynnie się powiększa).
 - `thumbnail` wskazuje zdjęcie na listach. Pierwszy obraz z `images` jest dużym zdjęciem produktu; zazwyczaj obie ścieżki wskazują ten sam plik. Każdy produkt musi mieć co najmniej jedno zdjęcie w `images`.
 - Opisy zdjęć pomagają opisać ich zawartość osobom korzystającym z czytników ekranu. Wszystkie ścieżki zaczynają się od `/sets/` i muszą dokładnie odpowiadać nazwom plików.
 - W JSON kolejne obiekty oddziela się przecinkami, ale po ostatnim elemencie tablicy przecinka nie ma.

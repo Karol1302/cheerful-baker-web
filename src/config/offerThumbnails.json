@@ -9,6 +9,16 @@
       "width": 800
     }
   ],
+  "/sets/balwanki.png": [
+    {
+      "url": "/sets/thumbnails/balwanek-duzy-alt1-400.webp",
+      "width": 400
+    },
+    {
+      "url": "/sets/thumbnails/balwanek-duzy-alt1-800.webp",
+      "width": 800
+    }
+  ],
   "/sets/domek_bialy.png": [
     {
       "url": "/sets/thumbnails/domek_bialy-400.webp",
@@ -46,6 +56,16 @@
     },
     {
       "url": "/sets/thumbnails/skarpeta-800.webp",
+      "width": 800
+    }
+  ],
+  "/sets/skarpeta_2.png": [
+    {
+      "url": "/sets/thumbnails/skarpeta-alt1-400.webp",
+      "width": 400
+    },
+    {
+      "url": "/sets/thumbnails/skarpeta-alt1-800.webp",
       "width": 800
     }
   ],
@@ -279,6 +299,16 @@
       "width": 800
     }
   ],
+  "/sets/boze-narodzenie-2026/21-ciastek-w-czapce/22.jpg": [
+    {
+      "url": "/sets/thumbnails/2026-21-ciastek-w-czapce-alt1-400.webp",
+      "width": 400
+    },
+    {
+      "url": "/sets/thumbnails/2026-21-ciastek-w-czapce-alt1-800.webp",
+      "width": 800
+    }
+  ],
   "/sets/boze-narodzenie-2026/23-kubek-czerwony/23.jpg": [
     {
       "url": "/sets/thumbnails/2026-23-kubek-czerwony-400.webp",
@@ -459,6 +489,16 @@
       "width": 800
     }
   ],
+  "/sets/boze-narodzenie-2026/40-zestaw-prezentowy-1/41.jpg": [
+    {
+      "url": "/sets/thumbnails/2026-40-zestaw-prezentowy-1-alt1-400.webp",
+      "width": 400
+    },
+    {
+      "url": "/sets/thumbnails/2026-40-zestaw-prezentowy-1-alt1-800.webp",
+      "width": 800
+    }
+  ],
   "/sets/boze-narodzenie-2026/42-zestaw-prezentowy-2/42.png": [
     {
       "url": "/sets/thumbnails/2026-42-zestaw-prezentowy-2-400.webp",
@@ -469,6 +509,16 @@
       "width": 800
     }
   ],
+  "/sets/boze-narodzenie-2026/42-zestaw-prezentowy-2/43.png": [
+    {
+      "url": "/sets/thumbnails/2026-42-zestaw-prezentowy-2-alt1-400.webp",
+      "width": 400
+    },
+    {
+      "url": "/sets/thumbnails/2026-42-zestaw-prezentowy-2-alt1-800.webp",
+      "width": 800
+    }
+  ],
   "/sets/boze-narodzenie-2026/zestaw-prezentowy-03/3.jpg": [
     {
       "url": "/sets/thumbnails/2026-zestaw-prezentowy-3-400.webp",
@@ -476,6 +526,16 @@
     },
     {
       "url": "/sets/thumbnails/2026-zestaw-prezentowy-3-800.webp",
+      "width": 800
+    }
+  ],
+  "/sets/boze-narodzenie-2026/zestaw-prezentowy-03/3_1.jpg": [
+    {
+      "url": "/sets/thumbnails/2026-zestaw-prezentowy-3-alt1-400.webp",
+      "width": 400
+    },
+    {
+      "url": "/sets/thumbnails/2026-zestaw-prezentowy-3-alt1-800.webp",
       "width": 800
     }
   ],
@@ -576,6 +636,16 @@
     },
     {
       "url": "/sets/thumbnails/2026-zestaw-prezentowy-13-800.webp",
+      "width": 800
+    }
+  ],
+  "/sets/boze-narodzenie-2026/zestaw-prezentowy-13/13_1.jpg": [
+    {
+      "url": "/sets/thumbnails/2026-zestaw-prezentowy-13-alt1-400.webp",
+      "width": 400
+    },
+    {
+      "url": "/sets/thumbnails/2026-zestaw-prezentowy-13-alt1-800.webp",
       "width": 800
     }
   ],
